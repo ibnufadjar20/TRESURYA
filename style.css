@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.content {
+  padding: 40px 20px;
+}
+
+.content h2 {
+  margin-bottom: 15px;
+  color: #60a5fa;
+}
+
+footer {
+  padding: 15px;
+  background: #020617;
+  font-size: 14px;
+}
